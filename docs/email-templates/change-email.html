@@ -1,0 +1,58 @@
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Changement d'adresse email</title>
+  <style>
+    body { margin:0; padding:0; background-color:#f0f4f8; font-family:Arial,sans-serif; }
+    .email-outer { background-color:#f0f4f8; padding:40px 0; }
+    .email-card { background-color:#ffffff; border-radius:16px; overflow:hidden; box-shadow:0 4px 20px rgba(0,0,0,0.08); }
+    .header-cell { background:linear-gradient(135deg,#007C7A,#005f5e); padding:30px; text-align:center; }
+    .header-title { color:#ffffff; margin:0; font-size:24px; font-weight:bold; }
+    .header-subtitle { color:#e0f2f1; margin:6px 0 0; font-size:13px; }
+    .content-cell { padding:30px 30px 20px; }
+    .content-title { color:#1a1a2e; font-size:20px; margin:0 0 10px; }
+    .content-text { color:#555; font-size:14px; line-height:1.6; }
+    .btn-cell { padding:10px 30px 30px; text-align:center; }
+    .btn { display:inline-block; background:linear-gradient(135deg,#007C7A,#005f5e); color:#ffffff; padding:14px 32px; border-radius:8px; text-decoration:none; font-weight:bold; font-size:15px; }
+    .hint-cell { padding:0 30px 20px; }
+    .hint-text { color:#888; font-size:12px; line-height:1.5; text-align:center; }
+    .footer-cell { background:#f8f9fa; padding:20px 30px; text-align:center; border-top:1px solid #eee; }
+    .footer-text { color:#999; font-size:11px; margin:0; }
+  </style>
+</head>
+<body>
+<table class="email-outer" width="100%" cellpadding="0" cellspacing="0">
+<tr><td align="center">
+<table class="email-card" width="500" cellpadding="0" cellspacing="0">
+<tr><td class="header-cell">
+<h2 class="header-title">Legal Form</h2>
+<p class="header-subtitle">Création d'entreprise simplifiée</p>
+</td></tr>
+<tr><td class="content-cell">
+<h2 class="content-title">Changement d'adresse email</h2>
+<p class="content-text">
+Vous avez demandé à changer votre adresse email. Cliquez sur le bouton ci-dessous pour confirmer votre nouvelle adresse.
+</p>
+</td></tr>
+<tr><td class="btn-cell">
+<a href="{{ .ConfirmationURL }}" class="btn">
+📧 Confirmer le nouvel email
+</a>
+</td></tr>
+<tr><td class="hint-cell">
+<p class="hint-text">
+Si vous n'avez pas demandé ce changement, ignorez cet email.
+</p>
+</td></tr>
+<tr><td class="footer-cell">
+<p class="footer-text">
+© 2026 Legal Form SARL — Côte d'Ivoire<br/>
+www.legalform.ci | contact@legalform.ci | +225 07 59 56 60 87
+</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
