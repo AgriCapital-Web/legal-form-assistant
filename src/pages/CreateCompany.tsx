@@ -53,13 +53,14 @@ export default function CreateCompany() {
     if (!user) { toast.error('Veuillez vous connecter'); navigate('/login'); return; }
     setLoading(true);
 
-    const { data: request, error } = await supabase.from('company_requests').insert({
+    const insertData: any = {
       ...form,
       user_id: user.id,
       status: 'pending',
       payment_status: 'unpaid',
-      associates: associates.filter(a => a.full_name),
-    }).select().single();
+      associates: associates.filter(a => a.full_name) as any,
+    };
+    const { data: request, error } = await supabase.from('company_requests').insert(insertData).select().single();
 
     if (error) {
       toast.error('Erreur: ' + error.message);
